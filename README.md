@@ -1,5 +1,5 @@
 ## Resume
-[Download my resume](./resume_npi.pdf)
+[My resume](./resume_npi.pdf)
 <!--
 **talestrom/talestrom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
